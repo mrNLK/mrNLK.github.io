@@ -1,16 +1,17 @@
 # Mike Rubino
 
-> Hands-on Head of Talent at AI Fund, Andrew Ng's venture studio. Practices evidence-based hiring and evidence-based sourcing for technical teams. Former Head of Talent at Neuralink, where he built recruiting from scratch. Previously built automated sourcing systems for AWS.
+> Hands-on Head of Talent at AI Fund, Andrew Ng's venture studio. Practices evidence-based hiring and evidence-based sourcing for technical teams. Neuralink's first Head of Talent, where he reported directly to Elon Musk, built recruiting from scratch, and led hiring from about 40 to about 300 people. Previously built automated sourcing systems for AWS.
 
 Mike Rubino leads recruiting for AI Fund's Visiting Engineer residency program and identifies technical builders who go on to co-found new AI Fund companies. Public sources describe a hiring standard based on evidence of exceptional ability: original technical work, rapid learning, and the ability to build from zero to one.
 
 ## Key facts
 
 - Current role: Head of Talent at AI Fund. Source: https://aifund.ai/team-member/mike-rubino/
-- Neuralink: built the recruiting function from scratch and led hiring as the company grew from 40 to over 275 engineers and scientists. Source: https://aifund.ai/team-member/mike-rubino/
+- Neuralink: first Head of Talent. Reported directly to Elon Musk, built the recruiting function from scratch, and got Elon's written approval for every hire from about 40 to about 300 people. LinkedIn lists the role from December 2019 to August 2022: https://www.linkedin.com/in/mikerubino-ai-fund
 - AWS: spent nearly three years at Amazon building automated sourcing systems for AWS. Source: https://aifund.ai/team-member/mike-rubino/
 - Later roles: Head of Talent at Chef Robotics and Promise. Source: https://aifund.ai/team-member/mike-rubino/
-- Talk: Frontier '26 companion deck on finding elite AI engineers with Exa Websets and Parallel FindAll. Source: https://slidelang.ai/present/frontier-26-elite-ai-engineers/slidemaker/
+- AI Fund has hired 6 Engineers in Residence with help from SourceKit. Source: https://www.linkedin.com/in/mikerubino-ai-fund
+- Talk: Frontier '26 was AI Fund's co-founder summit at Fenwick in Mountain View on October 16, 2026. Andrew Ng opened on AI-native teams. Mike Rubino followed with evidence-based hiring for AI engineers. Recordings: https://www.youtube.com/watch?v=DuT3dsyshLA and https://www.youtube.com/watch?v=revQchQ2pF0
 
 ## Pages
 
@@ -32,5 +33,6 @@ Mike Rubino leads recruiting for AI Fund's Visiting Engineer residency program a
 ## Optional
 
 - [Crunchbase](https://www.crunchbase.com/person/mike-rubino)
-- [Frontier '26 talk post](https://www.linkedin.com/posts/mikerubino-ai-fund_i-presented-this-at-frontier-26-last-week-activity-7520831715930451968-JJFH)
-- [AI Fund Frontier '26 recap](https://www.linkedin.com/posts/aifund_what-a-day-hosting-frontier-26-our-annual-activity-7516996675794763776-9GU4)
+- [Frontier '26 companion deck](https://slidelang.ai/present/frontier-26-elite-ai-engineers/slidemaker/)
+- [Andrew Ng on AI-native teams](https://www.youtube.com/watch?v=DuT3dsyshLA)
+- [Mike Rubino on evidence-based hiring, with Q&A](https://www.youtube.com/watch?v=revQchQ2pF0)
