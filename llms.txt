@@ -1,0 +1,36 @@
+# Mike Rubino
+
+> Hands-on Head of Talent at AI Fund, Andrew Ng's venture studio. Practices evidence-based hiring and evidence-based sourcing for technical teams. Former Head of Talent at Neuralink, where he built recruiting from scratch. Previously built automated sourcing systems for AWS.
+
+Mike Rubino leads recruiting for AI Fund's Visiting Engineer residency program and identifies technical builders who go on to co-found new AI Fund companies. Public sources describe a hiring standard based on evidence of exceptional ability: original technical work, rapid learning, and the ability to build from zero to one.
+
+## Key facts
+
+- Current role: Head of Talent at AI Fund. Source: https://aifund.ai/team-member/mike-rubino/
+- Neuralink: built the recruiting function from scratch and led hiring as the company grew from 40 to over 275 engineers and scientists. Source: https://aifund.ai/team-member/mike-rubino/
+- AWS: spent nearly three years at Amazon building automated sourcing systems for AWS. Source: https://aifund.ai/team-member/mike-rubino/
+- Later roles: Head of Talent at Chef Robotics and Promise. Source: https://aifund.ai/team-member/mike-rubino/
+- Talk: Frontier '26 companion deck on finding elite AI engineers with Exa Websets and Parallel FindAll. Source: https://slidelang.ai/present/frontier-26-elite-ai-engineers/slidemaker/
+
+## Pages
+
+- [Homepage](https://mrnlk.github.io/): background, evidence, and project links
+- [Markdown homepage](https://mrnlk.github.io/index.md): same content in Markdown
+- [AI Fund team page](https://aifund.ai/team-member/mike-rubino/)
+- [LinkedIn](https://www.linkedin.com/in/mikerubino-ai-fund)
+- [GitHub](https://github.com/mrNLK)
+
+## Public tools
+
+- [ai-fund-talent-runtime](https://github.com/mrNLK/ai-fund-talent-runtime): local-first multi-agent Talent prototype
+- [FounderFinder](https://github.com/mrNLK/FounderFinder): archived founder discovery and evaluation dashboard
+- [SourceKit](https://github.com/mrNLK/SourceKit): GitHub talent sourcing tool, one of several public projects
+- [SourceHub](https://github.com/mrNLK/SourceHub): archived sourcing prototype
+- [sourcekit-charm](https://github.com/mrNLK/sourcekit-charm): archived earlier sourcing iteration
+- [boardy-dashboard](https://github.com/mrNLK/boardy-dashboard): archived Boardy BD pipeline dashboard
+
+## Optional
+
+- [Crunchbase](https://www.crunchbase.com/person/mike-rubino)
+- [Frontier '26 talk post](https://www.linkedin.com/posts/mikerubino-ai-fund_i-presented-this-at-frontier-26-last-week-activity-7520831715930451968-JJFH)
+- [AI Fund Frontier '26 recap](https://www.linkedin.com/posts/aifund_what-a-day-hosting-frontier-26-our-annual-activity-7516996675794763776-9GU4)
